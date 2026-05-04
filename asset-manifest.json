@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/belajar-router/static/css/main.e6c13ad2.css",
+    "main.js": "/belajar-router/static/js/main.ad3926be.js",
+    "static/js/453.831e0d65.chunk.js": "/belajar-router/static/js/453.831e0d65.chunk.js",
+    "index.html": "/belajar-router/index.html",
+    "main.e6c13ad2.css.map": "/belajar-router/static/css/main.e6c13ad2.css.map",
+    "main.ad3926be.js.map": "/belajar-router/static/js/main.ad3926be.js.map",
+    "453.831e0d65.chunk.js.map": "/belajar-router/static/js/453.831e0d65.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.ad3926be.js"
+  ]
+}
